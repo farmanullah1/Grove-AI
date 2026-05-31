@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Moving gradient background color animation keyframes */
+@keyframes fluidGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-slow {
+  background: linear-gradient(-45deg, #F5F5F0, #E9E9E0, #F3F4F1, #E2ECE9, #EFEFED);
+  background-size: 300% 300%;
+  animation: fluidGradient 25s ease infinite;
+}
+
+.animate-gradient-chill {
+  background: linear-gradient(-45deg, #F5F5F0, #EAEAE0, #FBFBF9, #EBF5F1);
+  background-size: 300% 300%;
+  animation: fluidGradient 40s ease infinite;
+}
+
+.animate-gradient-pulse {
+  background: linear-gradient(-45deg, #EAEAE0, #E6ECE2, #F0F4EC, #E7EDEA);
+  background-size: 300% 300%;
+  animation: fluidGradient 12s ease infinite;
+}
+
+/* Custom scrollbar behaviors for clean scroll workspaces */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #D9D9CF;
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #B9B9AF;
+}
+
+/* Shimmer loadings */
+@keyframes softPulse {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 0.4; }
+}
+
+.pulse-gentle {
+  animation: softPulse 2.5s infinite ease-in-out;
+}
+

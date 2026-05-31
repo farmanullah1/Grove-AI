@@ -1,0 +1,6 @@
+{
+  "name": "Grove AI",
+  "description": "A mindful, tranquil workspace featuring Socratic dialogue guides, wellness journals, healing auditory and breathing oscillators.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
